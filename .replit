@@ -23,6 +23,10 @@ localPort = 808
 externalPort = 3000
 
 [[ports]]
+localPort = 3000
+externalPort = 3002
+
+[[ports]]
 localPort = 5904
 externalPort = 3001
 
@@ -33,3 +37,12 @@ externalPort = 8000
 [[ports]]
 localPort = 8080
 externalPort = 80
+
+[userenv]
+
+[userenv.shared]
+SUPABASE_URL = "https://rxswplmwcfqfblfylrmy.supabase.co"
+SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ4c3dwbG13Y2ZxZmJsZnlscm15Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3MjUyNDQxOSwiZXhwIjoyMDg4MTAwNDE5fQ.Qp_D3j7dcSkCd5ZuxnYtEPQErhIW7ONsAcrlhH-Lgvw"
+WAHA_URL = "https://stash-bot-api.onrender.com"
+BOT_PHONE_NUMBER = "917499680499"
+GEMINI_API_KEY = "AIzaSyAOhRAXXr5Y7o_DS6-AuTGJPgfv9nxNO6k"

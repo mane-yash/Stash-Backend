@@ -3,4 +3,4 @@ uvicorn
 requests
 google-genai
 pydantic
-python-dotenv
+sift-stack-py
